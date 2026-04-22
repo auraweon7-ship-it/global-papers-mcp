@@ -1,0 +1,42 @@
+{
+  "name": "global-papers-mcp",
+  "version": "1.0.0",
+  "description": "통합 해외 학술 논문 검색 MCP 서버 - OpenAlex, Semantic Scholar, CrossRef, arXiv",
+  "main": "server.py",
+  "type": "module",
+  "scripts": {
+    "start": "python server.py",
+    "test": "python test.py",
+    "dev": "python server.py"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "academic",
+    "papers",
+    "research",
+    "openalex",
+    "semantic-scholar",
+    "crossref",
+    "arxiv",
+    "claude",
+    "ai",
+    "fastmcp"
+  ],
+  "author": {
+    "name": "Global Papers MCP Contributors",
+    "email": "research@global-papers-mcp.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/global-papers-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/global-papers-mcp/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/global-papers-mcp#readme",
+  "license": "MIT",
+  "engines": {
+    "python": ">=3.9"
+  }
+}
